@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#673AB7</color> <!-- Purple Accent -->
+    <color name="colorPrimaryVariant">#512DA8</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#4CAF50</color> <!-- Green for Income -->
+    <color name="colorSecondaryVariant">#388E3C</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    
+    <color name="background_cream">#FFFDF5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_text">#757575</color>
+    <color name="divider">#EEEEEE</color>
+    
+    <color name="expense_red">#F44336</color>
+    <color name="income_green">#4CAF50</color>
+    
+    <!-- Chart Colors -->
+    <color name="color_food">#2196F3</color> 
+    <color name="color_travel">#FF9800</color> 
+    <color name="color_shopping">#9C27B0</color> 
+    <color name="color_bills">#673AB7</color> 
+
+    <color name="cat_food">#FF7043</color>
+    <color name="cat_coffee">#8D6E63</color>
+    <color name="cat_transport">#42A5F5</color>
+    <color name="cat_shopping">#AB47BC</color>
+    <color name="cat_groceries">#66BB6A</color>
+    <color name="cat_entertainment">#FFCA28</color>
+    <color name="cat_health">#EF5350</color>
+    <color name="cat_bills">#26A69A</color>
+    <color name="cat_insurance">#5C6BC0</color>
+    <color name="cat_other">#78909C</color>
+    
+    <color name="blue_gradient_start">#1A237E</color>
+    <color name="blue_gradient_end">#3949AB</color>
+</resources>
